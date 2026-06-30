@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Ahsaan Hassan — AI & Python Developer</title>
+  <meta name="description" content="AI & Python Developer from Pakistan specializing in building intelligent applications, automation solutions, and AI-powered platforms using LLMs, Streamlit, Gradio & Hugging Face.">
+  <meta name="keywords" content="AI Developer, Python Developer, LLM, Streamlit, Gradio, Hugging Face, Chatbot, Automation, Pakistan">
+  <meta property="og:title" content="Muhammad Ahsaan Hassan — AI & Python Developer">
+  <meta property="og:description" content="Building 20+ AI-powered applications. Specialized in LLMs, Streamlit, Gradio & intelligent automation.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@700,600,500,400&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Noise Overlay -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo hov" aria-label="Back to top">Ahsaan<span>.</span></a>
+      <ul class="nav__links" role="list">
+        <li><a href="#work"     class="nav__link hov" id="nav-work">Work</a></li>
+        <li><a href="#services" class="nav__link hov" id="nav-services">Services</a></li>
+        <li><a href="#process"  class="nav__link hov" id="nav-process">Process</a></li>
+        <li><a href="#about"    class="nav__link hov" id="nav-about">About</a></li>
+        <li><a href="mailto:ahsaank751@gmail.com" class="btn-pill hov" id="nav-contact">Let's Talk</a></li>
+      </ul>
+      <button class="nav__burger hov" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-menu__inner">
+      <ul class="mobile-menu__links" role="list">
+        <li><a href="#work"     class="mobile-menu__link hov" id="mmenu-work">Work</a></li>
+        <li><a href="#services" class="mobile-menu__link hov" id="mmenu-services">Services</a></li>
+        <li><a href="#process"  class="mobile-menu__link hov" id="mmenu-process">Process</a></li>
+        <li><a href="#about"    class="mobile-menu__link hov" id="mmenu-about">About</a></li>
+        <li><a href="mailto:ahsaank751@gmail.com" class="mobile-menu__link accent-coral hov" id="mmenu-contact">Let's Talk</a></li>
+      </ul>
+      <div class="mobile-menu__footer">
+        <a href="https://www.linkedin.com/in/muhammad-ahsaan-hassan-492238417/" target="_blank" rel="noopener" class="hov" id="mmenu-li">LinkedIn</a>
+        <a href="https://huggingface.co/spaces/Ahsaanstic" target="_blank" rel="noopener" class="hov" id="mmenu-hf">Hugging Face</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" id="hero" aria-label="Hero section">
+    <div class="hero__glow hero__glow--left"  aria-hidden="true"></div>
+    <div class="hero__glow hero__glow--right" aria-hidden="true"></div>
+
+    <div class="container hero__inner">
+      <!-- Left -->
+      <div class="hero__left">
+        <div class="hero__eyebrow">
+          <div class="eyebrow-line" aria-hidden="true"></div>
+          <span>Multidisciplinary</span>
+        </div>
+
+        <h1 class="hero__heading" id="hero-heading">
+          <div class="line-mask"><span class="line-inner">Muhammad</span></div>
+          <div class="line-mask"><span class="line-inner">Ahsaan</span></div>
+          <div class="line-mask"><span class="line-inner accent-taupe">Hassan.</span></div>
+        </h1>
+
+        <p class="hero__sub reveal-fade" style="--delay:0.5s">
+          <span>AI &amp; Python Developer</span>
+          <span class="hero__sub-dot" aria-hidden="true">·</span>
+          <span>20+ AI Applications</span>
+          <span class="hero__sub-dot" aria-hidden="true">·</span>
+          <span>Pakistan</span>
+        </p>
+
+        <div class="hero__ctas reveal-fade" style="--delay:0.65s">
+          <a href="#work"  class="btn-primary hov" id="hero-cta-work">View Work</a>
+          <a href="#about" class="btn-ghost  hov" id="hero-cta-about">About Me</a>
+        </div>
+      </div>
+
+      <!-- Right — Spinning Badge -->
+      <div class="hero__right">
+        <div class="badge-container" aria-label="Open to work badge">
+          <svg class="spinning-badge" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <path id="circle-path" d="M 100,100 m -75,0 a 75,75 0 1,1 150,0 a 75,75 0 1,1 -150,0"/>
+            </defs>
+            <text class="badge-text">
+              <textPath href="#circle-path" startOffset="0%">
+                OPEN TO WORK &bull; FREELANCE AVAILABLE &bull; AI DEVELOPER &bull;
+              </textPath>
+            </text>
+          </svg>
+          <a href="mailto:ahsaank751@gmail.com" class="badge-btn magnetic hov" id="heroBadgeBtn" aria-label="Send email">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H7M17 7V17"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint reveal-fade" style="--delay:0.85s" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MARQUEE
+  ============================================================ -->
+  <div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-content">
+        <span class="marquee-item">AI Development</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">Python</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">LLM Integration</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">Streamlit</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">Gradio</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">Hugging Face</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">Generative AI</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">Automation</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">Prompt Engineering</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">AI Chatbots</span>
+        <span class="marquee-star">✦</span>
+      </div>
+      <div class="marquee-content" aria-hidden="true">
+        <span class="marquee-item">AI Development</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">Python</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">LLM Integration</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">Streamlit</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">Gradio</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">Hugging Face</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">Generative AI</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">Automation</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">Prompt Engineering</span>
+        <span class="marquee-star">✦</span>
+        <span class="marquee-item">AI Chatbots</span>
+        <span class="marquee-star">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       SELECTED WORK
+  ============================================================ -->
+  <section class="work section" id="work" aria-label="Selected work">
+    <div class="container">
+      <header class="section-header">
+        <div class="section-label">
+          <span class="section-num" aria-hidden="true">02</span>
+          <div class="section-line" aria-hidden="true"></div>
+          <span>Selected Work</span>
+        </div>
+        <h2 class="section-heading line-mask-group">
+          <div class="line-mask"><span class="line-inner">Featured</span></div>
+          <div class="line-mask"><span class="line-inner">Projects.</span></div>
+        </h2>
+      </header>
+
+      <div class="work-grid" role="list">
+
+        <!-- Card 1 -->
+        <article class="work-card hov" data-index="01" role="listitem">
+          <div class="work-card__img-wrap">
+            <div class="work-card__bg" style="--grad: linear-gradient(135deg,#130526 0%,#0b1d3e 55%,#071830 100%)">
+              <div class="work-card__pattern work-card__pattern--1" aria-hidden="true"></div>
+            </div>
+            <div class="work-card__num" aria-hidden="true">01</div>
+            <div class="work-card__overlay">
+              <a href="https://huggingface.co/spaces/Ahsaanstic" target="_blank" rel="noopener" class="work-card__view-btn hov" id="card-view-1">View Project ↗</a>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <h3 class="work-card__title">AI Job Intelligence Center</h3>
+            <p class="work-card__desc">AI-powered career analysis platform providing personalized job insights, market analysis, skill-gap detection, and tailored career recommendations.</p>
+            <div class="work-card__tags" aria-label="Technologies used">
+              <span class="tag">Python</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">LLMs</span>
+              <span class="tag">Hugging Face</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="work-card hov" data-index="02" role="listitem">
+          <div class="work-card__img-wrap">
+            <div class="work-card__bg" style="--grad: linear-gradient(135deg,#06200f 0%,#001f2e 55%,#091a0c 100%)">
+              <div class="work-card__pattern work-card__pattern--2" aria-hidden="true"></div>
+            </div>
+            <div class="work-card__num" aria-hidden="true">02</div>
+            <div class="work-card__overlay">
+              <a href="https://huggingface.co/spaces/Ahsaanstic" target="_blank" rel="noopener" class="work-card__view-btn hov" id="card-view-2">View Project ↗</a>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <h3 class="work-card__title">AI Career Roadmap Generator</h3>
+            <p class="work-card__desc">Intelligent platform that creates personalized career roadmaps based on user goals, target technologies, and experience levels.</p>
+            <div class="work-card__tags" aria-label="Technologies used">
+              <span class="tag">Python</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">Prompt Engineering</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="work-card hov" data-index="03" role="listitem">
+          <div class="work-card__img-wrap">
+            <div class="work-card__bg" style="--grad: linear-gradient(135deg,#280a0a 0%,#1c1200 55%,#241000 100%)">
+              <div class="work-card__pattern work-card__pattern--3" aria-hidden="true"></div>
+            </div>
+            <div class="work-card__num" aria-hidden="true">03</div>
+            <div class="work-card__overlay">
+              <a href="https://huggingface.co/spaces/Ahsaanstic" target="_blank" rel="noopener" class="work-card__view-btn hov" id="card-view-3">View Project ↗</a>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <h3 class="work-card__title">AI Interview Simulator</h3>
+            <p class="work-card__desc">Realistic interview preparation platform featuring voice/text-based mock interviews, AI scoring, and personalized feedback for job seekers.</p>
+            <div class="work-card__tags" aria-label="Technologies used">
+              <span class="tag">Python</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">AI</span>
+              <span class="tag">Prompt Engineering</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="work-card hov" data-index="04" role="listitem">
+          <div class="work-card__img-wrap">
+            <div class="work-card__bg" style="--grad: linear-gradient(135deg,#090928 0%,#160a2a 55%,#091828 100%)">
+              <div class="work-card__pattern work-card__pattern--4" aria-hidden="true"></div>
+            </div>
+            <div class="work-card__num" aria-hidden="true">04</div>
+            <div class="work-card__overlay">
+              <a href="https://huggingface.co/spaces/Ahsaanstic" target="_blank" rel="noopener" class="work-card__view-btn hov" id="card-view-4">View Project ↗</a>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <h3 class="work-card__title">AI Study Assistant</h3>
+            <p class="work-card__desc">Educational AI assistant capable of summarizing documents, answering questions, and helping students master complex topics efficiently.</p>
+            <div class="work-card__tags" aria-label="Technologies used">
+              <span class="tag">Python</span>
+              <span class="tag">Gradio</span>
+              <span class="tag">Hugging Face</span>
+              <span class="tag">LLMs</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5 — Wide -->
+        <article class="work-card work-card--wide hov" data-index="05" role="listitem">
+          <div class="work-card__img-wrap">
+            <div class="work-card__bg" style="--grad: linear-gradient(135deg,#180a18 0%,#0c160c 40%,#1c1200 100%)">
+              <div class="work-card__pattern work-card__pattern--5" aria-hidden="true"></div>
+            </div>
+            <div class="work-card__num" aria-hidden="true">05</div>
+            <div class="work-card__overlay">
+              <a href="https://huggingface.co/spaces/Ahsaanstic" target="_blank" rel="noopener" class="work-card__view-btn hov" id="card-view-5">View Project ↗</a>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <h3 class="work-card__title">Resume Analyzer</h3>
+            <p class="work-card__desc">AI application that evaluates resumes against job descriptions, providing ATS optimization suggestions, formatting improvements, and actionable insights.</p>
+            <div class="work-card__tags" aria-label="Technologies used">
+              <span class="tag">Python</span>
+              <span class="tag">Gradio</span>
+              <span class="tag">AI</span>
+              <span class="tag">Prompt Engineering</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICES
+  ============================================================ -->
+  <section class="services section" id="services" aria-label="Services">
+    <div class="container">
+      <header class="section-header">
+        <div class="section-label">
+          <span class="section-num" aria-hidden="true">03</span>
+          <div class="section-line" aria-hidden="true"></div>
+          <span>What I Do</span>
+        </div>
+        <h2 class="section-heading line-mask-group">
+          <div class="line-mask"><span class="line-inner">Services</span></div>
+          <div class="line-mask"><span class="line-inner">&amp; Skills.</span></div>
+        </h2>
+      </header>
+
+      <div class="services-list" role="list">
+
+        <div class="service-row hov-service" role="listitem" id="svc-1">
+          <div class="service-num" aria-hidden="true">01</div>
+          <div class="service-body">
+            <h3 class="service-title">AI Application Development</h3>
+            <p class="service-desc">Building intelligent, production-ready AI applications using Python, Streamlit, and modern LLM frameworks — from concept through live deployment.</p>
+          </div>
+          <div class="service-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M7 17L17 7M17 7H7M17 7V17"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="service-row hov-service" role="listitem" id="svc-2">
+          <div class="service-num" aria-hidden="true">02</div>
+          <div class="service-body">
+            <h3 class="service-title">LLM Integration &amp; Prompt Engineering</h3>
+            <p class="service-desc">Designing and integrating Large Language Models with advanced prompt engineering to power chatbots, analyzers, and intelligent assistants.</p>
+          </div>
+          <div class="service-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M7 17L17 7M17 7H7M17 7V17"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="service-row hov-service" role="listitem" id="svc-3">
+          <div class="service-num" aria-hidden="true">03</div>
+          <div class="service-body">
+            <h3 class="service-title">Python Development &amp; Automation</h3>
+            <p class="service-desc">Creating robust automation scripts, workflow solutions, and data processing pipelines using Python and modern software engineering practices.</p>
+          </div>
+          <div class="service-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M7 17L17 7M17 7H7M17 7V17"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="service-row hov-service" role="listitem" id="svc-4">
+          <div class="service-num" aria-hidden="true">04</div>
+          <div class="service-body">
+            <h3 class="service-title">AI Chatbot Development</h3>
+            <p class="service-desc">Building conversational AI systems with natural language understanding, context-awareness, and personalized response generation capabilities.</p>
+          </div>
+          <div class="service-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M7 17L17 7M17 7H7M17 7V17"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="service-row hov-service" role="listitem" id="svc-5">
+          <div class="service-num" aria-hidden="true">05</div>
+          <div class="service-body">
+            <h3 class="service-title">Web App Deployment &amp; API Integration</h3>
+            <p class="service-desc">Deploying AI-powered applications on Hugging Face Spaces, integrating external APIs, and ensuring production-ready performance and reliability.</p>
+          </div>
+          <div class="service-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M7 17L17 7M17 7H7M17 7V17"/>
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROCESS
+  ============================================================ -->
+  <section class="process section" id="process" aria-label="Development process">
+    <div class="container">
+      <header class="section-header">
+        <div class="section-label">
+          <span class="section-num" aria-hidden="true">04</span>
+          <div class="section-line" aria-hidden="true"></div>
+          <span>How I Work</span>
+        </div>
+        <h2 class="section-heading line-mask-group">
+          <div class="line-mask"><span class="line-inner">My</span></div>
+          <div class="line-mask"><span class="line-inner">Process.</span></div>
+        </h2>
+      </header>
+
+      <div class="process-grid" role="list">
+
+        <div class="process-step reveal-up" role="listitem" id="proc-1">
+          <div class="process-step__phase">Phase 01</div>
+          <div class="process-step__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+            </svg>
+          </div>
+          <div class="process-step__connector" aria-hidden="true"></div>
+          <h3 class="process-step__title">Discovery</h3>
+          <p class="process-step__desc">Understanding requirements, defining scope, and mapping out the ideal AI solution before writing a single line of code.</p>
+        </div>
+
+        <div class="process-step reveal-up" role="listitem" id="proc-2" style="--delay:0.12s">
+          <div class="process-step__phase">Phase 02</div>
+          <div class="process-step__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+              <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>
+            </svg>
+          </div>
+          <div class="process-step__connector" aria-hidden="true"></div>
+          <h3 class="process-step__title">Architecture</h3>
+          <p class="process-step__desc">Selecting the right LLMs, designing the data flow, and structuring the integration points for a robust AI system.</p>
+        </div>
+
+        <div class="process-step reveal-up" role="listitem" id="proc-3" style="--delay:0.24s">
+          <div class="process-step__phase">Phase 03</div>
+          <div class="process-step__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+              <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+            </svg>
+          </div>
+          <div class="process-step__connector" aria-hidden="true"></div>
+          <h3 class="process-step__title">Development</h3>
+          <p class="process-step__desc">Building with clean Python code, iterative prompt engineering, and continuous refinement of model responses.</p>
+        </div>
+
+        <div class="process-step reveal-up" role="listitem" id="proc-4" style="--delay:0.36s">
+          <div class="process-step__phase">Phase 04</div>
+          <div class="process-step__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </div>
+          <h3 class="process-step__title">Deployment</h3>
+          <p class="process-step__desc">Publishing production-ready AI apps on Hugging Face Spaces with performance optimization and ongoing maintenance.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT
+  ============================================================ -->
+  <section class="about section" id="about" aria-label="About me">
+    <div class="container">
+      <div class="about__inner">
+        <div class="about__left">
+          <div class="section-label">
+            <span class="section-num" aria-hidden="true">05</span>
+            <div class="section-line" aria-hidden="true"></div>
+            <span>About Me</span>
+          </div>
+          <h2 class="section-heading line-mask-group">
+            <div class="line-mask"><span class="line-inner">Building</span></div>
+            <div class="line-mask"><span class="line-inner">the future</span></div>
+            <div class="line-mask"><span class="line-inner accent-coral">with AI.</span></div>
+          </h2>
+        </div>
+
+        <div class="about__right">
+          <p class="about__text reveal-up">
+            I am <strong>Muhammad Ahsaan Hassan</strong>, an AI &amp; Python Developer specializing in building intelligent applications, automation solutions, and AI-powered platforms. I have designed, developed, and deployed <span class="accent-coral">20+ AI applications</span> using LLMs, Python, Streamlit, Gradio, and Hugging Face Spaces.
+          </p>
+          <p class="about__text reveal-up" style="--delay:0.1s">
+            My focus is creating practical solutions that improve productivity, simplify workflows, and solve real-world problems through Artificial Intelligence. Currently pursuing a BSCS at Government College (affiliated with Gomal University), I'm passionate about developing scalable AI solutions that deliver real value.
+          </p>
+
+          <div class="about__stats reveal-up" style="--delay:0.18s">
+            <div class="stat">
+              <span class="stat__num">20<span class="accent-coral">+</span></span>
+              <span class="stat__label">AI Apps Built</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">5<span class="accent-coral">+</span></span>
+              <span class="stat__label">Tech Stacks</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">∞</span>
+              <span class="stat__label">Curiosity</span>
+            </div>
+          </div>
+
+          <div class="about__badges reveal-up" style="--delay:0.26s" aria-label="Technology skills">
+            <span class="badge-pill">Python</span>
+            <span class="badge-pill">LLMs</span>
+            <span class="badge-pill">Streamlit</span>
+            <span class="badge-pill">Gradio</span>
+            <span class="badge-pill">Hugging Face</span>
+            <span class="badge-pill">Prompt Engineering</span>
+            <span class="badge-pill">Generative AI</span>
+            <span class="badge-pill">Automation</span>
+            <span class="badge-pill">C / C++</span>
+            <span class="badge-pill">Git & GitHub</span>
+          </div>
+
+          <div class="about__meta reveal-up" style="--delay:0.34s">
+            <div class="about__location">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Dera Ismail Khan, Pakistan</span>
+            </div>
+            <div class="about__avail">
+              <span class="availability-dot" aria-hidden="true"></span>
+              <span class="accent-coral">Available for remote &amp; freelance work</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" id="contact" role="contentinfo">
+    <div class="container">
+
+      <!-- Big CTA -->
+      <div class="footer__cta">
+        <div class="section-label footer__cta-label">
+          <span class="section-num" aria-hidden="true">06</span>
+          <div class="section-line" aria-hidden="true"></div>
+          <span>Get In Touch</span>
+        </div>
+        <h2 class="footer__cta-heading line-mask-group">
+          <div class="line-mask"><span class="line-inner">Let's build</span></div>
+          <div class="line-mask"><span class="line-inner">something</span></div>
+          <div class="line-mask"><span class="line-inner accent-coral">brilliant.</span></div>
+        </h2>
+        <a href="mailto:ahsaank751@gmail.com" class="footer__email magnetic hov" id="footer-email">
+          ahsaank751@gmail.com
+        </a>
+      </div>
+
+      <!-- 4-col grid -->
+      <div class="footer__grid">
+        <div class="footer__col">
+          <p class="footer__brand-name">Ahsaan<span class="accent-coral">.</span></p>
+          <p class="footer__brand-desc">AI &amp; Python Developer crafting intelligent applications and automation solutions from Pakistan.</p>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__col-title">Navigate</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="#work"     class="footer__link hov" id="fl-work">Selected Work</a></li>
+            <li><a href="#services" class="footer__link hov" id="fl-services">Services</a></li>
+            <li><a href="#process"  class="footer__link hov" id="fl-process">Process</a></li>
+            <li><a href="#about"    class="footer__link hov" id="fl-about">About</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__col-title">Connect</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="https://www.linkedin.com/in/muhammad-ahsaan-hassan-492238417/" target="_blank" rel="noopener" class="footer__link hov" id="fl-linkedin">LinkedIn ↗</a></li>
+            <li><a href="https://huggingface.co/spaces/Ahsaanstic" target="_blank" rel="noopener" class="footer__link hov" id="fl-hf">Hugging Face ↗</a></li>
+            <li><a href="mailto:ahsaank751@gmail.com" class="footer__link hov" id="fl-email">Email Me</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__col-title">Contact</h3>
+          <ul class="footer__links" role="list">
+            <li><span class="footer__link">ahsaank751@gmail.com</span></li>
+            <li><span class="footer__link">+92 313 5092080</span></li>
+            <li><span class="footer__link">DI Khan, Pakistan</span></li>
+          </ul>
+          <div class="footer__avail">
+            <span class="availability-dot" aria-hidden="true"></span>
+            <span>Open to opportunities</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer__bottom">
+        <span class="footer__copy">&copy; 2025 Muhammad Ahsaan Hassan. All rights reserved.</span>
+        <button class="back-to-top magnetic hov" id="backToTop" aria-label="Scroll back to top">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M18 15l-6-6-6 6"/>
+          </svg>
+          <span>Back to Top</span>
+        </button>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
